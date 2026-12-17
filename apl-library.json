@@ -1,0 +1,20 @@
+{
+  "name": "lrucache_backend",
+  "package": "django-lrucache-backend",
+  "version": "1.0.0",
+  "title": "مكتبة lrucache_backend للغة APL",
+  "description": "مكتبة lrucache_backend للغة APL. كلمات عربية للغة APL تلف حزمة lrucache_backend.",
+  "entry": "lrucache_backend_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-lrucache-backend"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "lrucache_backend"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-lrucache_backend"
+}
