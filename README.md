@@ -1,3 +1,5 @@
+Last updated: 2026-12-17
+
 # مكتبة lrucache_backend للغة APL
 
 مكتبة lrucache_backend للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `lrucache_backend`.
